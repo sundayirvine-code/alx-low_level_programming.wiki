@@ -166,7 +166,7 @@ clean:
 #### The all target  
 Making multiple targets and you want all of them to run? Make an all target. Since this is the first rule listed, it will run by default if make is called without specifying a target.  
 
-``c
+```c
 all: one two three
 
 one:
@@ -180,9 +180,9 @@ clean:
 	rm -f one two three
 ```  
 
-#### Multiple targets  
+#### Multiple targets   
 
-```
+```c
 all: f1.o f2.o
 
 f1.o f2.o:
